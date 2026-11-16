@@ -15,6 +15,7 @@ type Props = {
   heading?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
   id?: string;
   label: string;
+  displayLabel?: React.ReactNode;
   children: React.ReactNode;
 };
 
@@ -70,6 +71,7 @@ export function ToggleFrame({
   firstload = "ON",
   heading = "h4",
   label,
+  displayLabel,
   id,
   children,
 }: Props) {
@@ -356,7 +358,7 @@ export function ToggleFrame({
               transition
             "
           >
-          {label}&nbsp;<span style={{ fontSize:'clamp(1.25rem, 1.1rem + 0.8vw, 1.75rem)', color: isOpen ? '#f70303':'#01f90a' }}>{isOpen ? "▽" : "▷"}</span>
+          {displayLabel}&nbsp;<span style={{ fontSize:'clamp(1.25rem, 1.1rem + 0.8vw, 1.75rem)', color: isOpen ? '#f70303':'#01f90a' }}>{isOpen ? "▽" : "▷"}</span>
           </button>
         </ToggleHeading>
 
@@ -382,7 +384,20 @@ export function ToggleFrame({
                   hover:dark:text-tkokhing-dark 
                   transition
                 "
-              ><span className='flex'>Collapse<span style={{fontSize: 'clamp(0.95rem, 0.85rem + 0.4vw, 1.2rem)', color: '#f70303'}}>△</span>[&nbsp;<span className='font-mono underline italic inline-block truncate max-w-[25ch]'>{label}</span>]</span>
+              >
+              <span className='inline-flex items-center align-middle'>
+                <span 
+                  className='leading-none mx-0.5' 
+                  style={{ fontSize: 'clamp(0.95rem, 0.85rem + 0.4vw, 1.2rem)', color: '#f70303' }}
+                >
+                  △
+                </span>
+                <span>[</span>
+                <span className='font-mono underline italic inline-block truncate max-w-[25ch] leading-none py-0.5'>
+                  {label}
+                </span>
+                <span>]</span>
+              </span>
               </button>
             </div>
             <hr className="my-0 w-full border-zinc-200 dark:border-zinc-800" />

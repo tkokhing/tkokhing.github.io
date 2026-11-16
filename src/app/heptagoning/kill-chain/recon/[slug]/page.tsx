@@ -1,5 +1,4 @@
 // [tkokhing/heptagoning/_heptagoning/_kill-chain/_recon] MDX_FOLDER
-// import { VICTIM1_IP, VICTIM1_PORT } from "@/lib/share/constants";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Container from "@/app/_components/preference/container";
@@ -12,7 +11,6 @@ import { RECON_Site, NMAP_Overview, NMAP_Vuln_Scan, NMAP_SMB_Enum, NMAP_TCP_Scan
 
 
 import { ToggleAllFrame } from "@/app/_components/preference/toggle-frame-display";
-// import { gobusterComponents, nmapComponents, reconsiteComponents, rustscanComponents,sqlComponents } from "@/lib/_data_exporter/pipeline/imported_mdx_components";
 
 type Params = {
   params: Promise<{
@@ -64,8 +62,6 @@ export default async function Post(props: Params) {
               postStatus={post.postStatus}
             />
             <PostBody content={post.content} components={{...ImportComponents}}/>
-            {/* <PostBody content={post.content} components={{...ImportComponents, ...gobusterComponents, ...nmapComponents, ...reconsiteComponents, ...rustscanComponents, ...sqlComponents}}/> */}
-
           </article>
         </ToggleAllFrame>
       </Container>

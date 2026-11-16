@@ -1,9 +1,9 @@
 "use client";
 
-import { monthdate } from "@/app/_components/preference/variable";
+import { datemonthyear } from "@/app/_components/preference/variable";
 
 export default function FilenameSuffix() {
-  const suffix = monthdate(new Date());
+  const suffix = datemonthyear(new Date());
   return (
     <>
       {`${suffix}`}

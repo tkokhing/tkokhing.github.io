@@ -41,8 +41,8 @@ export const BOX_DOMAIN_NAME = "ultimateweapon.org" //mine theillusionistheultim
 // // - Internal (172.16.242.173)
 // export const MS01_username = "r.andrews";  // updated
 // export const MS01_password = "BusyOfficeWorker890"; //updated
-export const MS01_username = "his_username";  // updated
-export const MS01_password = "his_password"; //updated
+export const MS01_username = "fool_username";  // updated
+export const MS01_password = "fool_password"; //updated
 
 // export const MS01_IP_EXT = "192.168.123.206";  //updated
 // export const MS01_IP_INT = "172.16.123.206"; // updated

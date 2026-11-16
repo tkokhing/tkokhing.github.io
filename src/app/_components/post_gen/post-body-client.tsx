@@ -27,7 +27,7 @@ export default function PostBodyClient({ children }: { children: React.ReactNode
       prose-code:bg-[#24292E] prose-code:text-[#77cbf2]
       prose-code:rounded-md prose-code:px-1.5
       prose-code:py-0.5 prose-code:font-thin
-      prose-code:text-sm prose-code:inline-block
+      prose-code:inline-block
       prose-code:leading-relaxed
         `}>
           {children}

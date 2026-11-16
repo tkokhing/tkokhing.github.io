@@ -897,15 +897,37 @@ export const ExpandAll = () => {
   return (
     <svg 
       version="1.1" 
-      viewBox="0 0 512 512" 
+      viewBox="0 0 60 60" 
       xmlns="http://www.w3.org/2000/svg" 
       height="20px" 
       width="20px"
     >
-    <g strokeLinecap="round" strokeLinejoin="round" fill="currentColor" stroke="currentColor">
-      <path d="M199.541,365.792c-4.237-4.093-10.99-3.976-15.083,0.262c-3.993,4.134-3.993,10.687,0,14.821l64,64 c4.157,4.174,10.911,4.187,15.085,0.03c0.01-0.01,0.02-0.02,0.03-0.03l64-64c4.093-4.237,3.976-10.99-0.261-15.083 c-4.134-3.993-10.688-3.993-14.821,0l-45.824,45.792V100.416l45.792,45.792c4.237,4.093,10.99,3.976,15.083-0.262 c3.993-4.134,3.993-10.687,0-14.821l-64-64c-4.157-4.174-10.911-4.187-15.085-0.03c-0.01,0.01-0.02,0.02-0.03,0.03l-64,64 c-4.093,4.237-3.975,10.99,0.262,15.083c4.134,3.992,10.687,3.992,14.82,0l45.824-45.792v311.168L199.541,365.792z"></path> 
-      <line strokeWidth="50" x1="0" y1="0" x2="512" y2="0" />
-      <line strokeWidth="50" x1="0" y1="512" x2="512" y2="512" />
+    <g strokeMiterlimit="8" strokeWidth="2" stroke="currentColor" >        
+      <line x1="0" y1="1" x2="60" y2="1" />
+      <line x1="0" y1="59" x2="60" y2="59" />
+      <g strokeWidth="1" fill="currentColor">
+        <polygon points="29.5,5 29.5,15 10,26 "/>
+        <polygon points="30.5,5 50,26 30.5,15 "/>
+        <polygon points="29.5,55 29.5,45 10,35 10 "/>        
+        <polygon points="30.5,55 50,35 30.5,45 "/>        
+      </g>
+    </g> 
+    </svg>
+
+  )
+};
+
+export const ResetAll = () => {
+  return (
+    <svg 
+      version="1.1" 
+      viewBox="0 0 32 32" 
+      xmlns="http://www.w3.org/2000/svg" 
+      height="32px" 
+      width="20px"
+    >
+    <g strokeMiterlimit="8" strokeWidth="1" stroke="currentColor" fill="currentColor" >
+      <path d="m27,8l-20.17,0l3.58,-3.59l-1.41,-1.41l-6,6l6,6l1.41,-1.41l-3.58,-3.59l20.17,0l0,16l-20,0l0,-7l-2,0l0,7a2,2 0 0 0 2,2l20,0a2,2 0 0 0 2,-2l0,-16a2,2 0 0 0 -2,-2z" />
     </g> 
     </svg>
   )
@@ -920,16 +942,15 @@ export const CollapseAll = () => {
       height="20px" 
       width="20px"
     >
-    <g strokeMiterlimit="8"strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor" >        
-      <line x1="0" y1="26" x2="60" y2="26" />
-      <line x1="0" y1="34" x2="60" y2="34" />
-      <line x1="30" y1="0" x2="30" y2="20" />
-      <line x1="23" y1="15" x2="30" y2="20" />
-      <line x1="37" y1="15" x2="30" y2="20" />
-      <line x1="30" y1="40" x2="30" y2="60" />
-      <line x1="23" y1="45" x2="30" y2="40" />
-      <line x1="37" y1="45" x2="30" y2="40" />
-    </g> 
+    <g stroke="currentColor" fill="none">
+      <line strokeWidth="2" x1="0" y1="30" x2="60" y2="30" />
+      <g strokeMiterlimit="8" strokeWidth="1" fill="currentColor" >
+        <polygon points="29.5,25 29.5,15 10,5 10 "/>
+        <polygon points="30.5,15 50,5 30.5,25 "/>
+        <polygon points="29.5,35 29.5,45 10,55 "/>
+        <polygon points="30.5,35 50,55 30.5,45 "/>
+      </g>
+    </g>
     </svg>
   )
 };
@@ -954,5 +975,6 @@ export default {
   LightModeIcon,
   ProfileLogoSVG,
   ExpandAll,
+  ResetAll,
   CollapseAll,
 };
