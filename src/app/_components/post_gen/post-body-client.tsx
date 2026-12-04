@@ -20,11 +20,12 @@ export default function PostBodyClient({ children }: { children: React.ReactNode
       prose-strong:font-extrabold 
       prose-em:text-sky-900 dark:prose-em:text-indigo-300
       prose-li:text-gray-600 dark:prose-li:text-slate-300
+      prose-li:marker:text-gray-600 dark:prose-li:marker:text-slate-300
       prose-ul:text-gray-600 dark:prose-ul:text-slate-300
       prose-table:text-zinc-700 dark:prose-table:text-zinc-300
       prose-code:before:content-[''] prose-code:after:content-['']
-
-      prose-code:bg-[#24292E] prose-code:text-[#77cbf2]
+      prose-th:text-purple-100    dark:prose-th:text-purple-950
+    prose-code:bg-[#24292E] prose-code:text-[#77cbf2]
       prose-code:rounded-md prose-code:px-1.5
       prose-code:py-0.5 prose-code:font-thin
       prose-code:inline-block

@@ -64,6 +64,12 @@
   border-radius: 0.325rem;
 }
 
+/* Standard language-labelled code blocks */
+/* scripting as <pre className="language-bash"><code>...</code></pre> */
+.prose pre[class*="language-"] code:not([data-kind]) {
+  @apply bg-transparent text-teal-600;
+}
+
 .prose pre::-webkit-scrollbar-track {
   background: transparent;
 }
@@ -84,47 +90,86 @@
   background: rgb(120, 120, 120);
 }
 
-/* Prevent tables from breaking container */
-.prose table {   
+/* Table container */
+.prose table {
   display: block;
-  margin-left: 0.5em;
-  margin-right: 0.5em;
-  table-layout: auto;
-  max-width:calc(100% - 1em);
+  width: fit-content;
+  max-width: calc(100% - 1em);
+  margin: 1em 0.5em;
   overflow-x: auto;
-  white-space: nowrap;
-  background: rgba(0,0,0,0.13);
-  border-radius: 0.125rem;
-  padding: 0.5rem;
-}
 
-.prose tbody td {
-    overflow-wrap: break-word;
+  background: rgba(214, 240, 137, 0.13);
+
+  border-collapse: collapse;
+  border-spacing: 0;
+  border-radius: 0.375rem;
+
+  table-layout: auto;
+  white-space: normal;
 }
 
 .dark .prose table {
-  background: rgba(255,255,255,0.24);
+  background: rgba(81, 187, 11, 0.24);
 }
 
-/* Chrome / Edge / Safari */
+/* Table header */
+.prose thead {
+  background-color: #9ca3af;
+}
+
+.dark .prose thead {
+  background-color: #dcfce7;
+}
+
+/* Header cells */
+.prose th {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* Body cells */
+.prose td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+/* Alternating row shading - LIGHT */
+.prose tbody tr:nth-child(odd) {
+  background-color: rgba(148, 163, 184, 0.10);
+}
+
+/* Alternating row shading - DARK */
+.dark .prose tbody tr:nth-child(odd) {
+  background-color: rgba(148, 163, 184, 0.15);
+}
+
+/* Table scrollbar */
 .prose table::-webkit-scrollbar {
-  height: 6px;  
+  height: 6px;
 }
 
 .prose table::-webkit-scrollbar-track {
   background: transparent;
 }
+
 .prose table::-webkit-scrollbar-thumb {
-  background: rgba(120,120,120,0.5);
+  background: rgba(120, 120, 120, 0.5);
   border-radius: 9999px;
 }
+
 .prose table::-webkit-scrollbar-thumb:hover {
   background: rgba(23, 23, 23, 0.5);
 }
+
 .dark .prose table::-webkit-scrollbar-thumb {
   background: rgb(245, 245, 245);
-  border-radius: 9999px;
 }
+
 .dark .prose table::-webkit-scrollbar-thumb:hover {
   background: rgb(120, 120, 120);
 }
